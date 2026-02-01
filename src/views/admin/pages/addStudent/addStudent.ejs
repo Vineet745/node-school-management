@@ -1,0 +1,161 @@
+<div class="wrapper">
+  <div class="content-wrapper">
+    <section class="content py-4">
+      <div class="container-fluid">
+        <div class="row d-flex justify-content-center align-items-center">
+          <div class="col-md-7">
+            <!-- general form elements -->
+            <div class="card card-secondary">
+              <div class="card-header">
+                <h3 class="card-title">Add Student</h3>
+              </div>
+              <!-- /.card-header -->
+              <!-- form start -->
+              <form method="post" action="/students/createStudent">
+                <div class="card-body">
+                  <div class="d-flex align-items-center">
+                    <div class="form-group col-md-6">
+                      <label for="exampleInputEmail1">first_name</label>
+                      <input
+                        type="text"
+                        name="first_name"
+                        class="form-control"
+                        id="exampleInputEmail1"
+                        placeholder="Enter first Name"
+                      />
+                    </div>
+                    <div class="form-group col-md-6">
+                      <label for="exampleInputEmail1">last_name</label>
+                      <input
+                        type="text"
+                        name="last_name"
+                        class="form-control"
+                        id="exampleInputEmail1"
+                        placeholder="Enter last Name"
+                      />
+                    </div>
+                  </div>
+                  <div
+                    class="d-flex align-items-center justify-content-between"
+                  >
+                    <div class="form-group col-md-6">
+                      <label for="exampleInputEmail1">address</label>
+                      <input
+                        type="text"
+                        name="address"
+                        class="form-control"
+                        id="exampleInputEmail1"
+                        placeholder="Enter address"
+                      />
+                    </div>
+                    <div class="form-group col-md-6">
+                      <label for="exampleInputEmail1">email</label>
+                      <input
+                        type="email"
+                        name="email"
+                        class="form-control"
+                        id="exampleInputEmail1"
+                        placeholder="Enter email"
+                      />
+                    </div>
+                  </div>
+                  <div
+                    class="d-flex align-items-center justify-content-between"
+                  >
+                    <div class="form-group col-md-6">
+                      <label for="exampleSelectRounded0">Select Class</label>
+                      <select
+                        name="class_id"
+                        class="custom-select rounded-0"
+                        id="exampleSelectRounded0"
+                      >
+                      <% classData.forEach((item,index)=>{%>
+                        <option value="<%= item.id %>"><%= item.class_name%></option>
+                        <% }) %>
+                      </select>
+                    </div>
+
+                    
+                    <div class="form-group col-md-6">
+                      <label for="exampleSelectRounded0">Select School</label>
+                      <select
+                      name="school_id"
+                      class="custom-select rounded-0"
+                      id="exampleSelectRounded0"
+                      >
+                      <% schoolData.forEach((item,index)=>{%>
+                      <option value="<%= item.id %>"><%= item.name%></option>
+                      <% }) %>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="exampleInputPassword1">phone</label>
+                    <input
+                      type="number"
+                      name="phone_number"
+                      class="form-control"
+                      id="exampleInputPassword1"
+                      placeholder="Enter your Number"
+                    />
+                  </div>
+                </div>
+                <!-- /.card-body -->
+
+                <div
+                  class="card-footer d-flex align-items-center justify-content-center"
+                >
+                  <button type="submit" class="btn btn-primary col-md-6">
+                    Submit
+                  </button>
+                </div>
+              </form>
+            </div>
+            <!-- /.card -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+<div class="card card-primary">
+              <div class="card-header">
+                <h3 class="card-title">Quick Example</h3>
+              </div>
+              <!-- /.card-header -->
+              <!-- form start -->
+              <form>
+                <div class="card-body">
+                  <div class="form-group">
+                    <label for="exampleInputEmail1">Email address</label>
+                    <input type="email" class="form-control" id="exampleInputEmail1" placeholder="Enter email">
+                  </div>
+                  <div class="form-group">
+                    <label for="exampleInputPassword1">Password</label>
+                    <input type="password" class="form-control" id="exampleInputPassword1" placeholder="Password">
+                  </div>
+                  <div class="form-group">
+                    <label for="exampleInputFile">File input</label>
+                    <div class="input-group">
+                      <div class="custom-file">
+                        <input type="file" class="custom-file-input" id="exampleInputFile">
+                        <label class="custom-file-label" for="exampleInputFile">Choose file</label>
+                      </div>
+                      <div class="input-group-append">
+                        <span class="input-group-text">Upload</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="form-check">
+                    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                    <label class="form-check-label" for="exampleCheck1">Check me out</label>
+                  </div>
+                </div>
+                <!-- /.card-body -->
+
+                <div class="card-footer">
+                  <button type="submit" class="btn btn-primary">Submit</button>
+                </div>
+              </form>
+            </div>
